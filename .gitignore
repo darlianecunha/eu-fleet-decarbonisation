@@ -1,0 +1,12 @@
+# Raw and processed data: EMSA data is not redistributed, and the
+# IMO x DWT and build-year tables are private compilations
+data/raw/
+data/processed/
+data/external/
+config/paths.json
+# Ship-level and named results stay local
+outputs/private/
+__pycache__/
+*.pyc
+.DS_Store
+*.zip
